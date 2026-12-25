@@ -1,0 +1,9 @@
+__pycache__/
+.pytest_cache/
+slprj/
+*.slxc
+*.asv
+*.autosave
+results/matlab/
+can/can_validated.csv
+can/can_raw_demo.csv

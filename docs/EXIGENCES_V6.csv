@@ -1,0 +1,8 @@
+ID,Objet,Essai,Verdict_attendu,Limite
+REQ-V6-01,Detecter radar fige pendant rapprochement,21/22,Detection persistante et couverture >=70%,Pas de preuve de collision evitee
+REQ-V6-02,Ne pas classer perturbation courte comme panne persistante,23,Saut diagnostique,La transition peut persister 0.5 s
+REQ-V6-03,Ne pas signaler radar fige si pas de rapprochement,24,Pas de fausse detection,Observabilite reduite a vitesse relative nulle
+REQ-V6-04,Pas de faux signal fige lorsque radar suit un mouvement reel,25,StuckPersistent=0,Seuils pedagogiques
+REQ-V6-05,Identifier l'absence de caracteristique observable,26,LIMITE_OBSERVABILITE,Une vitesse relative nulle ne suffit pas a conclure au bon fonctionnement
+REQ-V6-06,Continuer la campagne V5 sans masquer les collisions,01-20,Statuts sans suppression des dangers,Non regression a evaluer sur MATLAB
+REQ-V6-07,Conserver les tests CAN offline,VALIDATION_CAN_V6,9 cas testes en Python,CAN non integre en boucle fermee
